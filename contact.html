@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | Vishnu Priya</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">Vishnu<span>.</span></a>
+
+        <div class="nav-links" id="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="skills.html">Skills</a>
+            <a href="projects.html">Projects</a>
+            <a href="internships.html">Internships</a>
+            <a href="contact.html" class="active">Contact</a>
+        </div>
+
+        <button class="menu-toggle" id="menu-toggle">
+            <i data-lucide="menu"></i>
+        </button>
+    </nav>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact-section">
+
+        <div class="section-heading">
+            <p class="section-tag">GET IN TOUCH</p>
+
+            <h1>Let's <span>Connect</span></h1>
+
+            <p>
+                Have an opportunity or project in mind?
+                Feel free to contact me.
+            </p>
+        </div>
+
+        <div class="contact-container">
+
+            <!-- CONTACT INFORMATION -->
+            <div class="contact-info">
+
+                <h2>Contact Information</h2>
+
+                <p>
+                    I am looking for Java Developer opportunities
+                    and internships where I can learn and contribute.
+                </p>
+
+                <div class="contact-item">
+                    <i data-lucide="mail"></i>
+
+                    <div>
+                        <h3>Email</h3>
+
+                        <a href="mailto:vishnualager@gmail.com">
+                            vishnualager@gmail.com
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <i data-lucide="github"></i>
+
+                    <div>
+                        <h3>GitHub</h3>
+
+                        <a href="https://github.com/vishnupriya26-k"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            View GitHub Profile
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <i data-lucide="linkedin"></i>
+
+                    <div>
+                        <h3>LinkedIn</h3>
+
+                        <a href="https://www.linkedin.com/in/vishnu-priya-a-65a51737/"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            View LinkedIn Profile
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- CONTACT FORM -->
+            <div class="contact-form-container">
+
+                <h2>Send Me a Message</h2>
+
+                <form action="https://formsubmit.co/vishnualager@gmail.com"
+                      method="POST">
+
+                    <input type="hidden"
+                           name="_subject"
+                           value="New Portfolio Contact Message">
+
+                    <input type="hidden"
+                           name="_template"
+                           value="table">
+
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+
+                        <input type="text"
+                               id="name"
+                               name="name"
+                               placeholder="Enter your name"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+
+                        <input type="email"
+                               id="email"
+                               name="email"
+                               placeholder="Enter your email"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+
+                        <input type="text"
+                               id="subject"
+                               name="subject"
+                               placeholder="Enter subject"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+
+                        <textarea id="message"
+                                  name="message"
+                                  rows="5"
+                                  placeholder="Write your message..."
+                                  required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        Send Message
+                        <i data-lucide="send"></i>
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            © <span id="year"></span> Vishnu Priya.
+            All Rights Reserved.
+        </p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
